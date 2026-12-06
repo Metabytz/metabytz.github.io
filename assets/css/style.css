@@ -364,3 +364,9 @@ li { margin-bottom: .35em; }
 .split .feature-list strong { color: var(--ink); }
 @media (max-width: 900px) { .split { grid-template-columns: 1fr; gap: 28px; } }
 .service-links { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* "Coming soon" apps card */
+.app-soon { display: flex; align-items: center; gap: 24px 28px; flex-wrap: wrap; padding: 32px; }
+.app-soon > div:nth-child(2) { flex: 1 1 380px; }
+.app-soon h3 { font-size: 1.25rem; }
+.app-soon .icon { flex-shrink: 0; }
